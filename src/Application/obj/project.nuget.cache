@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "dgSpecHash": "fRwo6GghGmE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Saurabh\\Downloads\\ProductAPI_NoTests\\ProductAPI_Clean\\src\\Application\\Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Saurabh\\.nuget\\packages\\automapper\\12.0.1\\automapper.12.0.1.nupkg.sha512",
+    "C:\\Users\\Saurabh\\.nuget\\packages\\fluentvalidation\\11.9.0\\fluentvalidation.11.9.0.nupkg.sha512",
+    "C:\\Users\\Saurabh\\.nuget\\packages\\microsoft.csharp\\4.7.0\\microsoft.csharp.4.7.0.nupkg.sha512",
+    "C:\\Users\\Saurabh\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\Saurabh\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.0\\microsoft.extensions.logging.abstractions.8.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'AutoMapper' 12.0.1 has a known high severity vulnerability, https://github.com/advisories/GHSA-rvv3-g6hj-g44x",
+      "projectPath": "C:\\Users\\Saurabh\\Downloads\\ProductAPI_NoTests\\ProductAPI_Clean\\src\\Application\\Application.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Saurabh\\Downloads\\ProductAPI_NoTests\\ProductAPI_Clean\\src\\Application\\Application.csproj",
+      "libraryId": "AutoMapper",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
+}
