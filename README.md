@@ -6,10 +6,9 @@ A RESTful API for Product CRUD operations built with .NET 8, Clean Architecture,
 - **Framework**: .NET 8 / ASP.NET Core Web API
 - **Database**: SQL Server + Entity Framework Core
 - **Auth**: JWT with Refresh Token strategy
-- **Testing**: xUnit, Moq, WebApplicationFactory
+-
 - **Docs**: Swagger / OpenAPI
 - **Logging**: Serilog
-- **Containerization**: Docker + Docker Compose
 
 ## Project Structure
 ```
@@ -19,9 +18,7 @@ Solution/
 │   ├── Application/     # DTOs, Interfaces, Services, Validators, Mapping
 │   ├── Domain/          # Entities, Exceptions
 │   └── Infrastructure/  # EF Core, Repositories, UnitOfWork, Auth
-└── tests/
-    ├── API.Tests/        # Integration tests
-    └── Application.Tests # Unit tests
+
 ```
 
 ## Getting Started
@@ -76,9 +73,9 @@ dotnet run
 ## Running Tests
 ```bash
 dotnet test
-```
 
 ## Authentication
 All product/item endpoints require a Bearer JWT token.
 1. Register → Login → Copy `accessToken`
 2. In Swagger, click **Authorize** and enter: `Bearer <your_token>`
+
